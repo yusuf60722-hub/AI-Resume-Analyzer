@@ -1,0 +1,301 @@
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: #f4f7fc;
+        margin: 0;
+        padding: 0;
+    }
+
+    #score {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 10px solid green;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 40px;
+        font-weight: bold;
+        margin: 20px auto;
+        color: green;
+        #score{
+
+
+
+    box-shadow:
+    0 0 25px rgba(255,0,0,0.35);
+
+}
+    }
+
+    canvas {
+
+        max-width: 400px;
+
+        max-height: 400px;
+
+        margin: auto;
+
+    }
+
+ .light-mode{
+
+    background:#f4f7fc;
+    color:black;
+
+}
+
+.dark-mode{
+
+    background:#121212;
+    color:white;
+
+}
+
+    .dark-mode .upload-card,
+    .dark-mode .result-card {
+
+        background: #1e1e1e;
+        color: white;
+
+    }
+
+    input,
+    textarea,
+    select {
+
+        width: 100%;
+
+        padding: 14px;
+
+        border-radius: 12px;
+
+        border: 1px solid #444;
+
+        box-sizing: border-box;
+
+        font-size: 15px;
+
+    }
+
+
+
+
+    textarea {
+        width: 90%;
+        min-height: 200px;
+        padding: 15px;
+        font-size: 15px;
+        border-radius: 12px;
+
+    }
+
+    select {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+    }
+
+    .container {
+        max-width: 1200px;
+        width: 90%;
+        margin: auto;
+        text-align: center;
+        padding: 30px;
+
+    }
+
+    .upload-card,
+    .result-card {
+        background: white;
+        padding: 20px;
+        margin-top: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    input {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        margin: 10px;
+        background: #4CAF50;
+        color: white;
+    }
+
+    button:hover {
+        background: #0056b3;
+        transform: scale(1.05);
+        transition: 0.3s;
+
+    }
+
+    .progress-container {
+
+        margin: 10px 0;
+        text-align: left;
+
+    }
+
+    .progress-bar {
+
+        width: 100%;
+
+        max-width: 600px;
+
+        height: 20px;
+
+        background: #ddd;
+
+        border-radius: 10px;
+
+        overflow: hidden;
+
+    }
+
+    .progress {
+
+        height: 100%;
+        background: green;
+        width: 0%;
+
+    }
+
+    .card {
+
+        background: white;
+        padding: 25px;
+        margin: 25px auto;
+        width: 90%;
+        border-radius: 20px;
+        box-shadow:
+            0 10px 25px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform:
+            translateY(-3px);
+    }
+
+    .upload-card {
+        border-radius: 20px;
+        padding: 30px;
+    }
+
+    @keyframes fadeIn {
+
+        from {
+
+            opacity: 0;
+
+            transform:
+                translateY(20px);
+
+        }
+
+        to {
+
+            opacity: 1;
+
+            transform:
+                translateY(0);
+
+        }
+    }
+
+    #skillProgress {
+
+        width: 90%;
+
+        margin: auto;
+
+    }
+
+    #historyList,
+    #skills,
+    #missing,
+    #suggestions,
+    #interviewQuestions {
+
+        text-align: left;
+
+        width: 90%;
+
+        margin: auto;
+
+    }
+
+    .dark-mode .card {
+
+        background: #1e1e1e;
+
+        color: white;
+
+    }
+
+    h1 {
+
+        font-size: 42px;
+
+        margin-bottom: 10px;
+
+    }
+
+    h2 {
+
+        font-size: 30px;
+
+    }
+
+    h3 {
+
+        font-size: 22px;
+
+    }
+
+    label {
+
+        display: block;
+
+        text-align: left;
+
+        margin-bottom: 8px;
+
+        font-weight: 600;
+
+    }
+
+    footer{
+
+    margin:40px 0;
+
+    opacity:0.7;
+
+}
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
